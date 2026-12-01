@@ -105,8 +105,6 @@ jobs:
 
 
       - name: Publish (DV-1 divergence guard + supersede lineage)
-        env:
-          SWH_TOKEN: ${{ secrets.SWH_PERSONAL_TOKEN }}
         run: |
           EXTRA=()
           if [ "${{ inputs.supersede }}" = "true" ]; then
@@ -118,7 +116,7 @@ jobs:
             --final-repo "https://github.com/${{ github.repository }}" \
             --remote "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" \
             --curator-login "${{ github.actor }}" \
-            "${EXTRA[@]}" --json
+            "${EXTRA[@]}" --json | tee publish.json
 
       - name: Upload build report
         if: always()
