@@ -40,11 +40,12 @@ jobs:
       - name: Write SWH badges to README
         working-directory: wb
         run: |
-          REV="$(git -C ../sc rev-parse HEAD)"
-          DIR="swh:1:dir:$(git -C ../sc rev-parse HEAD^{tree})"
+          REV="$(git rev-parse HEAD)"
+          DIR="swh:1:dir:$(git rev-parse 'HEAD^{tree}')"
           python3 scripts/swh_badges.py \
             --origin "https://github.com/${{ github.repository }}" \
             --dir "$DIR" --rev "$REV"
+
 
       - name: Commit README
         working-directory: wb
