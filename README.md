@@ -20,7 +20,8 @@ This repository was created with the support of the Software Heritage Acquisitio
 For general considerations about the process, check out the [SWHAP guide](https://www.softwareheritage.org/swhap/) as initially published in 2019 with UNESCO.
 For a detailed step by step description of the process, check out the [SWHAP-CLI](https://github.com/SoftwareHeritage/swhapguide/blob/master/SwhapGuide-GitHub-CLI.pdf). The SWHAP@Inria guide is itself a simplified version of the step by step [SHWAP@Pisa guide](https://github.com/SoftwareHeritage/swhapguide/blob/master/SWHAP%40Pisa.pdf) published by the university of Pisa.
 
+<!-- swh-badges:start -->
+[![SWH](https://archive.softwareheritage.org/badge/origin/https://github.com/mathfichen/Chat-80/)](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/mathfichen/Chat-80)
 
-
-
-
+[![SWH](https://archive.softwareheritage.org/badge/swh:1:dir:6f09186bbcd4749e40ed48f2ae673edbbf2b1130/)](https://archive.softwareheritage.org/swh:1:dir:6f09186bbcd4749e40ed48f2ae673edbbf2b1130;origin=https://github.com/mathfichen/Chat-80;anchor=swh:1:rev:06c6113235996d41a1f2086937d7cd2beb14ffe0)
+<!-- swh-badges:end -->
