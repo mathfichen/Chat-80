@@ -23,5 +23,5 @@ For a detailed step by step description of the process, check out the [SWHAP-CLI
 <!-- swh-badges:start -->
 [![SWH](https://archive.softwareheritage.org/badge/origin/https://github.com/mathfichen/Chat-80/)](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/mathfichen/Chat-80)
 
-[![SWH](https://archive.softwareheritage.org/badge/swh:1:dir:5831f37021422a3123df93f59b77a78f0f204719/)](https://archive.softwareheritage.org/swh:1:dir:5831f37021422a3123df93f59b77a78f0f204719;origin=https://github.com/mathfichen/Chat-80;anchor=swh:1:rev:48bcf4cf9c367b401b358d879b4a7a0ed653a55f)
+[![SWH](https://archive.softwareheritage.org/badge/swh:1:dir:cd992f8d36c3382934380656679036c79b7ab6e7/)](https://archive.softwareheritage.org/swh:1:dir:cd992f8d36c3382934380656679036c79b7ab6e7;origin=https://github.com/mathfichen/Chat-80;anchor=swh:1:rev:b148730085582605c660057322bea5624219da94)
 <!-- swh-badges:end -->
